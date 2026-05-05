@@ -1,0 +1,7 @@
+# memae_detect — Python 依赖（建议 Python 3.9+）
+# PyTorch：CPU 版可直接 pip 安装；若需 CUDA，请按 https://pytorch.org 选择对应命令安装 torch/torchvision。
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0
+Pillow>=9.0.0
+opencv-python>=4.8.0
